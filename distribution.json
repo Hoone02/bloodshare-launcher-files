@@ -8,7 +8,7 @@
       "description": "BloodShare 서버",
       "icon": "https://raw.githubusercontent.com/Hoone02/bloodshare-launcher-files/main/icon.png",
       "version": "1.0.0",
-      "address": "pixelhoon.kr:25565",
+      "address": "64.176.238.112:25565",
       "minecraftVersion": "26.3",
       "mainServer": true,
       "autoconnect": true,
@@ -34,7 +34,7 @@
               "type": "VersionManifest",
               "artifact": {
                 "size": 2838,
-                "MD5": "f66f64fe23e28ffae9c038f666729125",
+                "MD5": "dc61e57a48b085d585dde850b4dfdffd",
                 "url": "https://raw.githubusercontent.com/Hoone02/bloodshare-launcher-files/main/fabric/fabric-loader-0.19.5-26.3.json"
               }
             },
@@ -114,16 +114,16 @@
           }
         },
         {
-          "id": "net.fabricmc.fabric-api:fabric-api:0.166.2+26.3",
-          "name": "Fabric API (0.166.2+26.3)",
+          "id": "net.fabricmc.fabric-api:fabric-api:0.167.0+26.3",
+          "name": "Fabric API (0.167.0+26.3)",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "size": 1797523,
-            "MD5": "6e761f94379e46dc0fe03b49b063a386",
-            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Zns5SSRA/fabric-api-0.166.2%2B26.3.jar"
+            "size": 1849354,
+            "MD5": "5e73c7869ab43b0b96ec055f0702972e",
+            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/lPHkrIVF/fabric-api-0.167.0%2B26.3.jar"
           }
         },
         {
@@ -153,16 +153,16 @@
           }
         },
         {
-          "id": "info.journeymap:journeymap:26.3-6.0.10+fabric",
-          "name": "JourneyMap (26.3-6.0.10+fabric)",
+          "id": "info.journeymap:journeymap:26.3-6.0.11+fabric",
+          "name": "JourneyMap (26.3-6.0.11+fabric)",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "size": 4384661,
-            "MD5": "f36492b1e6ab259e05ebd27af890e070",
-            "url": "https://cdn.modrinth.com/data/lfHFW1mp/versions/2zmj8ela/journeymap-fabric-26.3-6.0.10.jar"
+            "size": 4390864,
+            "MD5": "d9ec5065b734b0e0e6e4310693217a19",
+            "url": "https://cdn.modrinth.com/data/lfHFW1mp/versions/IDrgcxOq/journeymap-fabric-26.3-6.0.11.jar"
           }
         }
       ]
