@@ -34,7 +34,7 @@
               "type": "VersionManifest",
               "artifact": {
                 "size": 2838,
-                "MD5": "dc61e57a48b085d585dde850b4dfdffd",
+                "MD5": "00d2798415fbca3c05b8754226e45f77",
                 "url": "https://raw.githubusercontent.com/Hoone02/bloodshare-launcher-files/main/fabric/fabric-loader-0.19.5-26.3.json"
               }
             },
@@ -101,16 +101,16 @@
           ]
         },
         {
-          "id": "com.hoon:bloodshare-client:1.0.0",
+          "id": "com.hoon:bloodshare-client:1.1.0",
           "name": "BloodShare Client",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "size": 784875,
-            "MD5": "1222b8658a6f5be7d02a970e704cb097",
-            "url": "https://raw.githubusercontent.com/Hoone02/bloodshare-launcher-files/main/mods/bloodshare-client-1.0.0.jar"
+            "size": 795867,
+            "MD5": "b4d8e01d2402c2c71a9dd8be7dcfc724",
+            "url": "https://raw.githubusercontent.com/Hoone02/bloodshare-launcher-files/main/mods/bloodshare-client-1.1.0.jar"
           }
         },
         {
